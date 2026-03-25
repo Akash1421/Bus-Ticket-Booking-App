@@ -1,13 +1,30 @@
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 <div class="main">
     <mat-toolbar>
-    <div class="icons">
         <mat-icon>directions_bus</mat-icon>
-    </div>
-    <span>Red Bus</span>
-    <button matIconButton class="example-icon" aria-label="example icon-button with person">
-        <mat-icon >person</mat-icon>
+        <span>Bus Management</span>
+        <span class="spacer"></span>
+    <button mat-button>
+        <mat-icon>help_outline</mat-icon>
+        <span>Help</span>
+    </button>
+    <button mat-button [matMenuTriggerFor]="menu">
+        <mat-icon>person</mat-icon>
         <span>Account</span>
     </button>
+    <mat-menu #menu="matMenu">
+        <button mat-menu-item>
+            <mat-icon>account_box</mat-icon>
+            <span>Personal Information</span>
+        </button>
+        <button mat-menu-item>
+            <mat-icon>event</mat-icon>
+            <span>Bookings</span>
+        </button>
+        <button mat-menu-item>
+            <mat-icon>account_balance_wallet</mat-icon>
+            <span>Bus-wallet</span>
+        </button>
+    </mat-menu>
     </mat-toolbar>
 </div>
